@@ -9,4 +9,4 @@ O Projeto é running example da disciplina de Análise e Projeto de Sistemas.
 | Luís Gustavo  | Protipagem das telas no MarvelApp  | caang.2022119isinf32@aluno.ifpi.edu.br  |luisgustavo512  |
 | Cibelly  |  Protipagem das telas no MarvelApp  | caang.2022119isinf02@aluno.ifpi.edu.br  |amcyy  |
 | Rairam  |  Protipagem das telas no MarvelApp  | caang.2022119isinf38@aluno.ifpi.edu.br  |Rairamcv1  |
-| Gaby  | Criar a tela wiki Documento de visão  | caang.2022119isinf..@aluno.ifpi.edu.br  |..  |
+| Gaby  | Criar a tela wiki Documento de visão  | caang.2022119isinf13@aluno.ifpi.edu.br  |..  |
