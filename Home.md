@@ -1,1 +1,3 @@
-Welcome to the pi_turmab wiki!
+# Projeto SG
+O Projeto é running example da disciplina de Análise e Projeto de Sistemas.
+# Equipe
