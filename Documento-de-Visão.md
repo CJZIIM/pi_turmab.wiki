@@ -28,3 +28,5 @@ Nosso projeto visa solucionar este problema por meio da informatização do sist
 |que | faz o controle e informatiza a vida acadêmica dos alunos mantendo os responsáveis cientes e aumentando o controle da direção  |
 | diferente do  |método tradicional feito manualmente e do aplicativo Acadêmico Total Pais e Filhos  |
 |nosso produto | é um alternativa gratuita e funcional para o problema existente. |
+# 3 Descrições da parte interessada e do usuário
+## 3.1 Resumo da parte interessada
