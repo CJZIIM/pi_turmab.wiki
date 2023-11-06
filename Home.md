@@ -1,5 +1,5 @@
 # Projeto São Gonçalo - PI
-O Projeto é running example da disciplina de Análise e Projeto de Sistemas.
+O Projeto é sobre a criação de um site voltado para as informações(Onde comer, onde ficar, o que fazer...) da cidade de São Gonçalo, da disciplina de Análise e Projeto de Sistemas.
 # Equipe
 
 | Nome  | Responsabilidade | E-mail |GitHub |
