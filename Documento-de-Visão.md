@@ -2,7 +2,8 @@
 ##  1.1 Propósito
 Este documento tem como objetivo definir e organizar as características sobre o desenvolvimento da solução do Projeto de São Gonçalo do Piauí.
 ##  1.2 Escopo
-Este projeto tem como finalidade de explorar a cidade de São Gonçalo e ter informações sobre o município.
+Este projeto tem como objetivo unir os conhecimento de programação com os conhecimentos da matéria de geografia.
+Tem finalidade de explorar a cidade de São Gonçalo e ter informações sobre o município.
 
 O software, a ser implementado, deve apresentar pontos da cidade, por exemplo: comida, lazer, educação, entre outros.
 ## 1.3 Visão Geral
