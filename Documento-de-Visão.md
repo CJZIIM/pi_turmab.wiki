@@ -6,7 +6,7 @@ Este projeto tem como objetivo unir os conhecimento de programação com os conh
 
 Tem finalidade de explorar a cidade de São Gonçalo e ter informações sobre o município.
 
-O software, a ser implementado, deve apresentar pontos da cidade, por exemplo: comida, lazer, educação, entre outros.
+O software, a ser implementado, deve apresentar pontos da cidade, por exemplo: alimentação, lazer, educação, entre outros.
 ## 1.3 Visão Geral
 O sistema irá oferecer uma maneira informatizada e eficiente dos dados coletados sobre a cidade de São Gonçalo do Piauí. O usuário
- ter acesso a fotos e vídeos sobre os pontos da cidade, informações de onde comer, onde ficar, sobre a educação e os lugares de lazer. 
+ terá acesso a fotos e vídeos sobre os pontos da cidade, informações de onde comer, onde ficar, sobre a educação e os lugares de lazer. 
