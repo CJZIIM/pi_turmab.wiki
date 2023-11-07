@@ -1,6 +1,6 @@
 # 1. Introdução
 ##  1.1 Propósito
-Este documento tem como objetivo definir e organizar as características sobre o desenvolvimento da solução do Projeto de São Gonçalo do Piauí.
+Este documento tem como objetivo definir e organizar as características sobre o desenvolvimento de um web site da São Gonçalo do Piauí.
 ##  1.2 Escopo
 Este projeto tem como objetivo unir os conhecimento de programação com os conhecimentos da matéria de geografia.
 
