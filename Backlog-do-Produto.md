@@ -12,7 +12,7 @@
 |--|--|--|
 |001|Revisar a tela wiki Home|Concluido
 |002|Revisar Documento de visão|Concluido
-|003|Revisar Documento de visão|Concluido
+|003|Revisar os protótipos das telas no MarvelApp|Concluido
 |004|Revisar Documento de visão|Concluido
 |005|Revisar Documento de visão|Concluido
 |006|Revisar Documento de visão|Andamento
