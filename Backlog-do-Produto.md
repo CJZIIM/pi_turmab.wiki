@@ -14,5 +14,5 @@
 |002|Revisar Documento de visão|Concluido
 |003|Revisar os protótipos das telas no MarvelApp|Concluido
 |004|Prototipagem das telas no MarvelApp|Andamento
-|005|Revisar Documento de visão|Concluido
+|005|Revisar os protótipos das telas no MarvelApp|Concluido
 |006|Revisar Documento de visão|Concluido
