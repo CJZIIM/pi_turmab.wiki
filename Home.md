@@ -4,7 +4,7 @@ O Projeto é sobre a criação de um site voltado para as informações(Onde com
 
 | Nome  | Responsabilidade | E-mail |GitHub |
 | ------------- | ------------- | ------------- |------------- |
-| Clidenor Junior  | 001 | caang.2022119isinf07@aluno.ifpi.edu.br  |CJZIIM |
+| Clidenor Junior  | [001](https://github.com/CJZIIM/pi_turmab/wiki/Backlog-do-Produto#tarefas) | caang.2022119isinf07@aluno.ifpi.edu.br  |CJZIIM |
 | João Miguel  | 002  | caang.2022119isinf22@aluno.ifpi.edu.br  |miguel-leal77  |
 | Luís Gustavo  | 003  | caang.2022119isinf32@aluno.ifpi.edu.br  |luisgustavo512  |
 | Cibelly  |  004  | caang.2022119isinf02@aluno.ifpi.edu.br  |amcyy  |
