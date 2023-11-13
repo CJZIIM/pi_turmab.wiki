@@ -9,4 +9,4 @@ O Projeto é sobre a criação de um site voltado para as informações(Onde com
 | Luís Gustavo  | Revisar os protótipos das telas no MarvelApp  | caang.2022119isinf32@aluno.ifpi.edu.br  |luisgustavo512  |
 | Cibelly  |  Prototipagem das telas no MarvelApp  | caang.2022119isinf02@aluno.ifpi.edu.br  |amcyy  |
 | Rairan  | Revisar os protótipos das telas no MarvelApp | caang.2022119isinf38@aluno.ifpi.edu.br  |Rairancv1  |
-| Gaby  | Criar a tela wiki Documento de visão  | caang.2022119isinf13@aluno.ifpi.edu.br  |gaby90 |
+| Gaby  | Criar a tela wiki Documento de visão  | caang.2022119isinf13@aluno.ifpi.edu.br  |boylook |
