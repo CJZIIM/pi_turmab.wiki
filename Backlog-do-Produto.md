@@ -8,6 +8,8 @@
 |O que Visitar, mais informações da pagina|https://marvelapp.com/prototype/8b6eb94/screen/92967168|
 |Onde Ficar|https://marvelapp.com/prototype/8b6eb94/screen/92894299|
 |Educação|https://marvelapp.com/prototype/8b6eb94/screen/93503886|
+|Economia|https://marvelapp.com/prototype/8b6eb94/screen/93503998|
+|Saúde|https://marvelapp.com/prototype/8b6eb94/screen/93504063|
 # Tarefas
 |Id|tarefas|Status|
 |--|--|--|
