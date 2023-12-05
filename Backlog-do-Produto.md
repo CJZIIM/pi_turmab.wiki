@@ -7,6 +7,7 @@
 |O que Visitar|https://marvelapp.com/project/6816907/screen/92894298|
 |O que Visitar, mais informações da pagina|https://marvelapp.com/prototype/8b6eb94/screen/92967168|
 |Onde Ficar|https://marvelapp.com/prototype/8b6eb94/screen/92894299|
+|Educação|https://marvelapp.com/prototype/8b6eb94/screen/93503886|
 # Tarefas
 |Id|tarefas|Status|
 |--|--|--|
