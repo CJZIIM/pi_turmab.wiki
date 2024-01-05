@@ -9,4 +9,4 @@ O Projeto é sobre a criação de um site voltado para as informações(Onde com
 | Luís Gustavo  | 003  | caang.2022119isinf32@aluno.ifpi.edu.br  |luisgustavo512  |
 | Cibelly  |  004  | caang.2022119isinf02@aluno.ifpi.edu.br  |amcyy  |
 | Rairan  | 005| caang.2022119isinf38@aluno.ifpi.edu.br  |Rairancv1  |
-| Gabrielly  | 006 | caang.2022119isinf13@aluno.ifpi.edu.br  |boylook |
+| Gabrielly  | 006 | caang.2022119isinf13@aluno.ifpi.edu.br  |boylook/gaby60|
